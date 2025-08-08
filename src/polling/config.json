@@ -1,0 +1,7 @@
+{
+  "store": "fuhua",
+  "poll_interval_sec": 10,
+  "order_api_url": "https://retell-office-status-production.up.railway.app/api/pending-orders?store=fuhua",
+  "printer_name": "",
+  "printer_type": "default"
+}
